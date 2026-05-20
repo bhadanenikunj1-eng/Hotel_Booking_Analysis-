@@ -46,3 +46,11 @@ The dataset consists of hotel booking records including hotel type, booking date
 
 11. Results & Conclusion 
 The project successfully demonstrates how Power BI can be used to analyze hotel booking data and generate business insights through interactive dashboards. It highlights booking behavior, cancellation trends, and hotel performance, helping improve data-driven decision-making and reporting efficiency.
+
+<img width="895" height="499" alt="Screenshot 2026-05-20 123627" src="https://github.com/user-attachments/assets/0113854a-f100-4d94-acb9-e8c92f61f45f" />
+
+<img width="886" height="494" alt="Screenshot 2026-05-20 130613" src="https://github.com/user-attachments/assets/e25a4d6a-4cae-4de7-8e30-028fc855add4" />
+
+<img width="889" height="490" alt="Screenshot 2026-05-20 130656" src="https://github.com/user-attachments/assets/0c7c3c8e-54f2-4899-b014-849cde6623d4" />
+
+<img width="884" height="492" alt="Screenshot 2026-05-20 130734" src="https://github.com/user-attachments/assets/0b093145-c55b-4c58-a0f4-fdd9dae0b69e" />
